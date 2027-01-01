@@ -16,6 +16,11 @@ I build **offline desktop** and **online web-based** management software for bus
 - **STITCHPRO — Tailoring Management System** — measurements, designs, orders and payments.
 - **Al Orouba Container Rental Website** — professional business website for a Riyadh, Saudi Arabia company.
 
+## 🎓 Certifications
+
+- **AWS Academy Graduate – Cloud Foundations – Training Badge** — Amazon Web Services (AWS Academy), December 2026 · 20 hours · [Verify digital badge](https://www.credly.com/badges/f8df0f13-4f62-478e-bd94-3d8409670429)
+
+ 
 ## 📫 Contact
 - Email: gulzarali.div@gmail.com
 - Location: Peshawar, Pakistan
